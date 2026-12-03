@@ -1,23 +1,22 @@
-# ✦ JÚLIA CALEGRIM — DIGITAL SPACE
+````markdown
+<div align="center">
 
-\<div align="center">
+<img src="./assets/banner.jpg" width="100%" alt="Retro Acid Cosmic Banner"/>
 
-\<img src="./assets/banner.jpg" width="100%" alt="Retro Acid Cosmic Banner"/>
+<br/>
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=HELLO%2C+WORLD!+I'M+JULIA+%E2%9C%A6;FRONT-END+%26+BACK-END+DEVELOPER;TURNING+IDEAS+INTO+CODE;WELCOME+TO+MY+DIGITAL+UNIVERSE." alt="Typing SVG"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=HELLO%2C+WORLD!+I](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=22\&duration=3000\&pause=1000\&color=FF69B4\&center=true\&vCenter=true\&width=650\&lines=HELLO%2C+WORLD!+I)'M+J%C3%9ALIA+%E2%9C%A6;FRONT-END+%26+BACK-END+DEVELOPER;TURNING+IDEAS+INTO+CODE;WELCOME+TO+MY+DIGITAL+UNIVERSE." alt="Typing SVG"/>
+<br/><br/>
 
-\<br/>
+`CREATIVE MIND` ✦ `DEVELOPER IN PROGRESS` ✦ `DIGITAL EXPLORER`
 
-`CREATIVE MIND`　✦　`DEVELOPER IN PROGRESS`　✦　`DIGITAL EXPLORER`
+<br/>
 
-\<br/>
+<img src="https://img.shields.io/badge/PROFILE-ONLINE-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://komarev.com/ghpvc/?username=juliacalegarim&style=for-the-badge&color=9D4EDD&label=PROFILE+VIEWS"/>
 
-\
-
-
-\</div>
+</div>
 
 ---
 
@@ -35,7 +34,7 @@ const julia = {
     tools: ["Git", "GitHub", "VS Code", "Figma"],
     motto: "Dream in code. Build the future."
 };
-```
+````
 
 Hey! I'm **Júlia**, a technology enthusiast passionate about development, creativity and turning ideas into real projects.
 
@@ -51,21 +50,21 @@ I enjoy working with both front-end and back-end development, always looking for
 
 \<div align="center">
 
-### `FRONT-END`
+### FRONT-END
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,vue&theme=dark](https://skillicons.dev/icons?i=html,css,js,vue\&theme=dark)" alt="HTML CSS JavaScript Vue.js"/>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,vue&theme=dark](https://skillicons.dev/icons?i=html,css,js,vue\&theme=dark)" />
 
-### `BACK-END`
+### BACK-END
 
-\<img src="[https://skillicons.dev/icons?i=python,fastapi&theme=dark](https://skillicons.dev/icons?i=python,fastapi\&theme=dark)" alt="Python FastAPI"/>
+\<img src="[https://skillicons.dev/icons?i=python,fastapi&theme=dark](https://skillicons.dev/icons?i=python,fastapi\&theme=dark)" />
 
-### `DATABASE`
+### DATABASE
 
-\<img src="[https://skillicons.dev/icons?i=mysql&theme=dark](https://skillicons.dev/icons?i=mysql\&theme=dark)" alt="MySQL"/>
+\<img src="[https://skillicons.dev/icons?i=mysql&theme=dark](https://skillicons.dev/icons?i=mysql\&theme=dark)" />
 
-### `TOOLS & WORKSPACE`
+### TOOLS & WORKSPACE
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma\&theme=dark)" alt="Git GitHub VS Code Figma"/>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma\&theme=dark)" />
 
 \</div>
 
@@ -95,24 +94,23 @@ A platform focused on welcoming, supporting and providing information to women e
 \</p>
 
 \<p align="center">
-\<a href="[https://github.com/juliacalegarim/SEU-REPOSITORIO-ACOLHELA](https://github.com/juliacalegarim/SEU-REPOSITORIO-ACOLHELA)">
+\<a href="[https://github.com/juliacalegarim](https://github.com/juliacalegarim)">
 \<img src="[https://img.shields.io/badge/VIEW_PROJECT-FF69B4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-FF69B4?style=for-the-badge\&logo=github\&logoColor=white)"/>
 \</a>
 \</p>
 
-\</td> \<td width="50%" valign="top">
+\</td>
+
+\<td width="50%" valign="top">
 
 \<h3 align="center">✧ Riso Saudável\</h3>
 
-\<p align="center"> A project dedicated to health, creativity and technology. \</p>
+\<p align="center"> A project focused on health, creativity and technology. \</p>
+
+\<p align="center"> \<img src="[https://img.shields.io/badge/PROJECT-9D4EDD?style=flat-square](https://img.shields.io/badge/PROJECT-9D4EDD?style=flat-square)"/> \<img src="[https://img.shields.io/badge/DEVELOPMENT-FF9E44?style=flat-square](https://img.shields.io/badge/DEVELOPMENT-FF9E44?style=flat-square)"/> \</p>
 
 \<p align="center">
-\<img src="[https://img.shields.io/badge/DEVELOPMENT-9D4EDD?style=flat-square](https://img.shields.io/badge/DEVELOPMENT-9D4EDD?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/CREATIVE_PROJECT-FF9E44?style=flat-square](https://img.shields.io/badge/CREATIVE_PROJECT-FF9E44?style=flat-square)"/>
-\</p>
-
-\<p align="center">
-\<a href="[https://github.com/juliacalegarim/SEU-REPOSITORIO-RISO](https://github.com/juliacalegarim/SEU-REPOSITORIO-RISO)">
+\<a href="[https://github.com/juliacalegarim](https://github.com/juliacalegarim)">
 \<img src="[https://img.shields.io/badge/VIEW_PROJECT-FF69B4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-FF69B4?style=for-the-badge\&logo=github\&logoColor=white)"/>
 \</a>
 \</p>
@@ -127,7 +125,7 @@ A platform focused on welcoming, supporting and providing information to women e
 
 \<div align="center">
 
-\<img src="[https://img.shields.io/badge/SYSTEM-ONLINE-FF69B4?style=flat-square&logo=probot&logoColor=white](https://img.shields.io/badge/SYSTEM-ONLINE-FF69B4?style=flat-square\&logo=probot\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/SYSTEM-ONLINE-FF69B4?style=flat-square](https://img.shields.io/badge/SYSTEM-ONLINE-FF69B4?style=flat-square)"/>
 
 \</div>
 
@@ -150,7 +148,7 @@ A platform focused on welcoming, supporting and providing information to women e
 
 \<div align="center">
 
-### `SYSTEM PERFORMANCE`
+### SYSTEM PERFORMANCE
 
 \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=juliacalegarim&show_icons=true&theme=synthwave&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=juliacalegarim\&show_icons=true\&theme=synthwave\&hide_border=true\&include_all_commits=true)" alt="GitHub Stats"/>
 
@@ -188,7 +186,7 @@ A platform focused on welcoming, supporting and providing information to women e
 
 \<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/juliacalegarim/juliacalegarim/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/juliacalegarim/juliacalegarim/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Snake animation"/>
+\<img src="[https://raw.githubusercontent.com/juliacalegarim/juliacalegarim/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/juliacalegarim/juliacalegarim/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Snake Animation"/>
 
 \</div>
 
@@ -198,13 +196,17 @@ A platform focused on welcoming, supporting and providing information to women e
 
 \<div align="center">
 
-### `LET'S CREATE SOMETHING AMAZING`
+### LET'S CREATE SOMETHING AMAZING
 
-\<a href="[https://www.linkedin.com/in/SEU-LINKEDIN/](https://www.linkedin.com/in/SEU-LINKEDIN/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=FF69B4](https://img.shields.io/badge/LINKEDIN-0D0D0D?style=for-the-badge\&logo=linkedin\&logoColor=FF69B4)"/> \</a>
+\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=FF69B4](https://img.shields.io/badge/LINKEDIN-0D0D0D?style=for-the-badge\&logo=linkedin\&logoColor=FF69B4)"/>
+\</a>
 
-\<a href="[https://www.instagram.com/SEU-INSTAGRAM/](https://www.instagram.com/SEU-INSTAGRAM/)"> \<img src="[https://img.shields.io/badge/INSTAGRAM-0D0D0D?style=for-the-badge&logo=instagram&logoColor=FF69B4](https://img.shields.io/badge/INSTAGRAM-0D0D0D?style=for-the-badge\&logo=instagram\&logoColor=FF69B4)"/> \</a>
+\<a href="[https://www.instagram.com/](https://www.instagram.com/)">
+\<img src="[https://img.shields.io/badge/INSTAGRAM-0D0D0D?style=for-the-badge&logo=instagram&logoColor=FF69B4](https://img.shields.io/badge/INSTAGRAM-0D0D0D?style=for-the-badge\&logo=instagram\&logoColor=FF69B4)"/>
+\</a>
 
-\<a href="mailto\:SEU-EMAIL">
+\<a href="mailto\:SEUEMAIL\@EXEMPLO.COM">
 \<img src="[https://img.shields.io/badge/EMAIL-0D0D0D?style=for-the-badge&logo=gmail&logoColor=FF69B4](https://img.shields.io/badge/EMAIL-0D0D0D?style=for-the-badge\&logo=gmail\&logoColor=FF69B4)"/>
 \</a>
 
@@ -218,30 +220,17 @@ A platform focused on welcoming, supporting and providing information to women e
 
 \<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=17&duration=3500&pause=1000&color=FF69B4&center=true&vCenter=true&width=550&lines=END+OF+TRANSMISSION...;THE+FUTURE+IS+BUILT+WITH+CODE.;SEE+YOU+IN+THE+NEXT+COMMIT+%E2%9C%A6](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=17\&duration=3500\&pause=1000\&color=FF69B4\&center=true\&vCenter=true\&width=550\&lines=END+OF+TRANSMISSION...;THE+FUTURE+IS+BUILT+WITH+CODE.;SEE+YOU+IN+THE+NEXT+COMMIT+%E2%9C%A6)" alt="Footer animation"/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=17&duration=3500&pause=1000&color=FF69B4&center=true&vCenter=true&width=550&lines=END+OF+TRANSMISSION...;THE+FUTURE+IS+BUILT+WITH+CODE.;SEE+YOU+IN+THE+NEXT+COMMIT](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=17\&duration=3500\&pause=1000\&color=FF69B4\&center=true\&vCenter=true\&width=550\&lines=END+OF+TRANSMISSION...;THE+FUTURE+IS+BUILT+WITH+CODE.;SEE+YOU+IN+THE+NEXT+COMMIT)." alt="Footer Animation"/>
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/MADE_WITH-LOVE_AND_CODE-9D4EDD?style=flat-square](https://img.shields.io/badge/MADE_WITH-LOVE_AND_CODE-9D4EDD?style=flat-square)"/>
 
 \<br/>
-
-\<img src="[https://img.shields.io/badge/MADE_WITH-LOVE\_&\_CODE-9D4EDD?style=flat-square](https://img.shields.io/badge/MADE_WITH-LOVE_&_CODE-9D4EDD?style=flat-square)"/>
 
 **© 2026 JÚLIA CALEGRIM**
 
 `DREAM IN CODE. BUILD THE FUTURE.`
 
 \</div>
-
-
-<!--
-**juliacalegarim/juliacalegarim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\`\`\`
